@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#0F172A"/>
+  <text x="512" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="168">
+    <tspan fill="url(#g)">&lt;</tspan><tspan fill="#F8FAFC">gilby</tspan><tspan fill="url(#g)">/&gt;</tspan>
+  </text>
+  <rect x="332" y="620" width="360" height="10" rx="5" fill="url(#g)"/>
+  <text x="512" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="40" letter-spacing="12" fill="#94A3B8">WEB DEVELOPER</text>
+</svg>

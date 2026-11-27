@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#0B1120"/>
+  <polygon points="512,140 742,272 742,536 512,668 282,536 282,272" fill="#111C33" stroke="url(#g)" stroke-width="28" stroke-linejoin="round"/>
+  <text x="512" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="210" fill="#F8FAFC">G</text>
+  <text x="372" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="130" fill="url(#g)">{</text>
+  <text x="652" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="130" fill="url(#g)">}</text>
+  <text x="512" y="820" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="100" letter-spacing="14" fill="#F8FAFC">GILBY.DEV</text>
+  <text x="512" y="885" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="32" letter-spacing="8" fill="#22D3EE">DESIGN · BUILD · LAUNCH</text>
+</svg>

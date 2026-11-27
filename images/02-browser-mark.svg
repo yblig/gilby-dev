@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#F8FAFC"/>
+  <rect x="262" y="130" width="500" height="460" rx="64" fill="#5B4BD6" opacity="0.18" transform="translate(16 22)"/>
+  <rect x="262" y="130" width="500" height="460" rx="64" fill="url(#g)"/>
+  <rect x="262" y="130" width="500" height="96" rx="64" fill="#0F172A" opacity="0.18"/>
+  <rect x="262" y="190" width="500" height="36" fill="#0F172A" opacity="0.0"/>
+  <circle cx="330" cy="180" r="16" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="378" cy="180" r="16" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="426" cy="180" r="16" fill="#FFFFFF" opacity="0.4"/>
+  <text x="490" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="290" fill="#FFFFFF">G</text>
+  <rect x="628" y="300" width="22" height="200" rx="6" fill="#FFFFFF"/>
+  <text x="512" y="790" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="120" fill="#0F172A">gilby<tspan fill="#7C3AED">.dev</tspan></text>
+  <text x="512" y="870" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" letter-spacing="6" fill="#64748B">JASA PEMBUATAN WEBSITE</text>
+</svg>
