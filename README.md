@@ -2,12 +2,12 @@
 
 Website portofolio & jasa pembuatan website Gilby. Satu halaman statis (HTML + CSS + JS, tanpa framework), mobile-first, siap deploy di Vercel.
 
-## Yang perlu diganti
+## Kontak
 
 Di `index.html`:
 
-- Nomor WhatsApp: cari `6281200000000` (link `wa.me`) dan `+62 812-xxxx-xxxx` (teks tampil)
-- Email: cari `email@kamu.com`
+- WhatsApp: `6282135272525` (link `wa.me`) dan `+62 821-3527-2525` (teks tampil)
+- Email: `gilbydaniswara2@gmail.com`
 
 ## Menambah karya
 
