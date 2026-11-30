@@ -60,7 +60,6 @@
         {"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Moonlight Art Shop","url":"https://yblig.github.io/moonlight-art-shop/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"Nada Tiles","url":"https://nada-tiles.vercel.app/","genre":"Rhythm","gamePlatform":["Web browser","Android"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Balap Kursi Kantor","url":"https://balap-kursi-kantor.vercel.app/","genre":"Racing","gamePlatform":"Web browser","image":"https://gilby-dev.vercel.app/images/balap-kursi-kantor.jpg","playMode":["SinglePlayer","MultiPlayer"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
-        {"@type":"ListItem","position":5,"item":{"@type":"VideoGame","name":"Sunset Bay","url":"https://sunset-bay-blond.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":6,"item":{"@type":"VideoGame","name":"Catur Kayu Klasik","url":"https://light-sigma-three.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":7,"item":{"@type":"VideoGame","name":"Vocabulary Battle","url":"https://vocabulary-battle-lime.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":8,"item":{"@type":"WebApplication","name":"Strukku","url":"https://strukku-eight.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
@@ -627,6 +626,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           </div>
         </article>
 
+        <article class="work" data-cat="game" data-id="sunset" data-reveal data-tilt style="--d:.1s">
+          <div class="work-in">
+            <a class="shot" href="https://sunset-bay-blond.vercel.app/" target="_blank" rel="noopener">
+              <div class="shot-bar"><i></i><i></i><i></i><em>sunset-bay-blond.vercel.app</em></div>
+              <img src="images/sunset-bay.jpg" alt="Sampul game Sunset Bay, kota pantai saat matahari terbenam" loading="lazy" width="1200" height="630">
+            </a>
+            <div class="work-body">
+              <span class="work-kind">Game Web 3D · Open World</span>
+              <h3>Sunset Bay</h3>
+              <p>Game kota pantai 3D yang jalan langsung di browser. Jalan kaki, nyetir mobil, sampai terbang keliling kota, ambil pekerjaan, dan kabur dari kejaran polisi.</p>
+              <div class="tags"><span>Open World</span><span>3D Browser</span><span>Nyetir &amp; Terbang</span><span>Belum di Google</span></div>
+              <div class="work-links">
+                <button class="btn" data-play="sunset">Main di Sini
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></button>
+                <a class="btn ghost" href="https://sunset-bay-blond.vercel.app/" target="_blank" rel="noopener">Tab Baru</a>
+                <button class="btn ghost small" data-qv="sunset">Detail</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <div class="next-card" data-reveal style="--d:.1s">
           <div>
             <h3>Proyek berikutnya? <span class="grad-text">Bisa punyamu.</span></h3>
@@ -641,12 +661,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <p>Game, aplikasi, dan website lain yang sudah online.</p>
       </div>
       <div class="minis">
-        <a class="mini" data-cat="game" href="https://sunset-bay-blond.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.00s">
-          <span class="work-kind">Game Web 3D · Open World</span>
-          <h3>Sunset Bay</h3>
-          <p>Game kota pantai 3D: jalan kaki, nyetir, sampai terbang keliling kota, ambil pekerjaan, dan kabur dari kejaran polisi.</p>
-          <span class="mini-foot"><em>sunset-bay-blond.vercel.app</em><b>Main <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
-        </a>
         <a class="mini" data-cat="game" href="https://light-sigma-three.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.06s">
           <span class="work-kind">Game Papan · 2 Pemain</span>
           <h3>Catur Kayu Klasik</h3>
@@ -1024,6 +1038,8 @@ const P={
     d:'Website promosi art shop terakota, gerabah, dan dekorasi interior.',f:['Galeri produk','Pesan langsung lewat WhatsApp','Bahasa Indonesia dan English','Lokasi toko dengan peta','Ringan dibuka di HP']},
   nada:{t:'Nada Tiles',k:'Game Web & Android · Rhythm Game',live:'https://nada-tiles.vercel.app/',img:['images/nada-tiles.jpg'],play:true,
     d:'Game piano tiles yang bisa dimainkan di browser dan Android.',f:['Upload MP3, not tersusun otomatis','Editor chart','Market lagu publik','Papan skor dunia dan komentar','Level dan pencapaian','Versi APK Android']},
+  sunset:{t:'Sunset Bay',k:'Game Web 3D · Open World',live:'https://sunset-bay-blond.vercel.app/',img:['images/sunset-bay.jpg'],play:true,
+    d:'Game kota pantai 3D yang bisa dimainkan langsung di browser. Belum didaftarkan ke Google, jadi buka lewat link ini dulu.',f:['Kota pantai 3D yang bisa dijelajah bebas','Jalan kaki, nyetir, dan terbang','Ambil pekerjaan di kota','Kabur dari kejaran polisi']},
   balap:{t:'Balap Kursi Kantor',k:'Game Web 3D · Racing · Early Access',live:'https://balap-kursi-kantor.vercel.app/',img:['images/balap-kursi-kantor.jpg','images/balap-kursi-kantor-menu.jpg'],play:true,
     d:'Balapan kursi kantor 3D di kantor, gudang, parkiran basement, dan lobi mal. Masih early access, kontennya terus bertambah.',f:['4 map 3D yang luas','Loncatan, jalur cabang, dan panah dorongan','Drift dengan turbo 3 level','Boost dengan cooldown','Time trial melawan bayangan rekor','Multiplayer online sampai 4 orang','Analog layar sentuh dan stik game','Pengaturan grafis buat HP dan tablet']}
 };
@@ -1046,7 +1062,7 @@ function quickView(id){const p=P[id];if(!p)return;$('qvTitle').textContent=p.t;
 function play(id){const p=P[id];if(!p)return;const m=$('qv');if(m.classList.contains('on'))closeModal(m);
   $('playTitle').textContent=p.t;$('playOpen').href=p.live;
   $('playFrame').innerHTML=`<iframe src="${p.live}" title="${esc(p.t)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen loading="lazy"></iframe>`;
-  $('playNote').textContent=id==='balap'?'Keyboard: W kayuh, A D belok, Spasi rem dan drift, Shift boost. Di HP lebih enak buka di tab baru lalu layar penuh.':'Kalau suara belum keluar, ketuk layar game sekali.';
+  $('playNote').textContent=id==='sunset'?'Klik layar game dulu biar kontrolnya aktif. Di HP lebih enak buka di tab baru.':id==='balap'?'Keyboard: W kayuh, A D belok, Spasi rem dan drift, Shift boost. Di HP lebih enak buka di tab baru lalu layar penuh.':'Kalau suara belum keluar, ketuk layar game sekali.';
   openModal($('play'));}
 document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q){e.preventDefault();quickView(q.dataset.qv);return;}const pl=e.target.closest('[data-play]');if(pl){e.preventDefault();play(pl.dataset.play);}});
 
@@ -1096,7 +1112,6 @@ $('themeBtn').addEventListener('click',()=>applyTheme(themeI+1,true));
 const CMDS=[
   ...['karya:Karya','layanan:Layanan','stack:Teknologi','proses:Proses','faq:FAQ','kontak:Kontak'].map(s=>{const [id,n]=s.split(':');return {n:'Ke bagian '+n,k:'bagian',run:()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'})};}),
   ...Object.entries(P).map(([id,p])=>({n:p.t,k:p.play?'main':'karya',run:()=>p.play?play(id):quickView(id)})),
-  {n:'Sunset Bay',k:'game',run:()=>window.open('https://sunset-bay-blond.vercel.app/','_blank','noopener')},
   {n:'Catur Kayu Klasik',k:'game',run:()=>window.open('https://light-sigma-three.vercel.app/','_blank','noopener')},
   {n:'Vocabulary Battle',k:'game',run:()=>window.open('https://vocabulary-battle-lime.vercel.app/','_blank','noopener')},
   {n:'Strukku',k:'aplikasi',run:()=>window.open('https://strukku-eight.vercel.app/','_blank','noopener')},
