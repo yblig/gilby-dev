@@ -59,7 +59,16 @@
         {"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"SD Wirya Sedana","url":"https://sd-wirya-sedana.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Moonlight Art Shop","url":"https://yblig.github.io/moonlight-art-shop/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
         {"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"Nada Tiles","url":"https://nada-tiles.vercel.app/","genre":"Rhythm","gamePlatform":["Web browser","Android"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
-        {"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Balap Kursi Kantor","url":"https://balap-kursi-kantor.vercel.app/","genre":"Racing","gamePlatform":"Web browser","image":"https://gilby-dev.vercel.app/images/balap-kursi-kantor.jpg","playMode":["SinglePlayer","MultiPlayer"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}}
+        {"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Balap Kursi Kantor","url":"https://balap-kursi-kantor.vercel.app/","genre":"Racing","gamePlatform":"Web browser","image":"https://gilby-dev.vercel.app/images/balap-kursi-kantor.jpg","playMode":["SinglePlayer","MultiPlayer"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":5,"item":{"@type":"VideoGame","name":"Sunset Bay","url":"https://sunset-bay-blond.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":6,"item":{"@type":"VideoGame","name":"Catur Kayu Klasik","url":"https://light-sigma-three.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":7,"item":{"@type":"VideoGame","name":"Vocabulary Battle","url":"https://vocabulary-battle-lime.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":8,"item":{"@type":"WebApplication","name":"Strukku","url":"https://strukku-eight.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":9,"item":{"@type":"WebApplication","name":"Ruang Dongeng","url":"https://ruang-dongeng-zeta.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":10,"item":{"@type":"WebApplication","name":"Library UTS SDWS","url":"https://library-five-woad.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":11,"item":{"@type":"WebApplication","name":"Kaca Ramalan","url":"https://kaca-ramalan.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":12,"item":{"@type":"WebSite","name":"Warung BJM","url":"https://warung-bjm.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":13,"item":{"@type":"WebSite","name":"Ucapan Nyepi Saka 1948","url":"https://ucapan-nyepi.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}}
       ]
     }
   ]
@@ -295,7 +304,7 @@ p{margin:0}
 .cta p{margin-top:16px;color:rgba(255,255,255,.82);max-width:560px;font-size:1.08rem}
 .cta .btn{background:#fff;color:#1E1B4B;box-shadow:0 14px 40px -12px rgba(0,0,0,.45)}
 .cta .btn.ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
-.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.contacts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
 .contact{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--line);transition:border-color .3s,transform .3s}
 .contact:hover{border-color:rgba(34,211,238,.4);transform:translateY(-4px)}
 .contact .icon{margin:0;width:48px;height:48px;flex:none}
@@ -316,6 +325,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
 
 /* ===== v2 additions ===== */
+.more-head{margin:56px 0 22px}
+.more-head h3{font-size:clamp(1.5rem,3.4vw,2rem)}
+.more-head p{color:var(--muted);margin-top:6px}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:20px;background:var(--surface);border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s}
+.mini:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.35);box-shadow:0 22px 44px -24px rgba(34,211,238,.4)}
+.mini h3{font-size:1.25rem}
+.mini p{color:var(--muted);font-size:.93rem;flex:1}
+.mini-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.mini-foot em{font-style:normal;font-family:var(--mono);font-size:.72rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mini-foot b{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;color:var(--brand-text);flex:none}
+.mini-foot svg{width:16px;height:16px}
+.mini.hide{display:none}
+@media (max-width:1000px){.minis{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.minis{grid-template-columns:1fr}}
+
 .skip{position:fixed;left:12px;top:-60px;z-index:200;padding:12px 18px;border-radius:12px;background:var(--brand);color:var(--on-brand);font-weight:700;transition:top .2s}
 .skip:focus{top:12px}
 :focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:8px}
@@ -507,13 +532,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <div class="wrap">
       <div class="section-head" data-reveal>
         <span class="eyebrow">// karya terpilih</span>
-        <h2>Website yang sudah <span class="grad-text">live</span></h2>
-        <p>Beberapa proyek yang sudah saya kerjakan dan bisa langsung kamu buka. Gamenya bisa langsung dimainkan dari sini.</p>
+        <h2>Karya yang sudah <span class="grad-text">live</span></h2>
+        <p>Website, game, dan aplikasi yang sudah saya kerjakan dan bisa langsung kamu buka. Beberapa game bisa langsung dimainkan dari sini.</p>
       </div>
       <div class="filters" role="tablist" aria-label="Filter karya" data-reveal>
-        <button class="filter on" data-f="all" role="tab" aria-selected="true">Semua <b>4</b></button>
-        <button class="filter" data-f="web" role="tab" aria-selected="false">Website <b>2</b></button>
-        <button class="filter" data-f="game" role="tab" aria-selected="false">Game <b>2</b></button>
+        <button class="filter on" data-f="all" role="tab" aria-selected="true">Semua <b>13</b></button>
+        <button class="filter" data-f="web" role="tab" aria-selected="false">Website <b>4</b></button>
+        <button class="filter" data-f="game" role="tab" aria-selected="false">Game <b>5</b></button>
+        <button class="filter" data-f="app" role="tab" aria-selected="false">Aplikasi <b>4</b></button>
       </div>
 
       <div class="works">
@@ -531,7 +557,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
               <div class="work-links">
                 <a class="btn" href="https://sd-wirya-sedana.vercel.app/" target="_blank" rel="noopener">Lihat Live
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-                <a class="btn ghost" href="https://github.com/yblig/sd-wirya-sedana" target="_blank" rel="noopener">Kode</a>
                 <button class="btn ghost small" data-qv="sdws">Detail</button>
               </div>
             </div>
@@ -552,7 +577,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
               <div class="work-links">
                 <a class="btn" href="https://yblig.github.io/moonlight-art-shop/" target="_blank" rel="noopener">Lihat Live
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-                <a class="btn ghost" href="https://github.com/yblig/moonlight-art-shop" target="_blank" rel="noopener">Kode</a>
                 <button class="btn ghost small" data-qv="moonlight">Detail</button>
               </div>
             </div>
@@ -574,7 +598,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
                 <button class="btn" data-play="nada">Main di Sini
                   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></button>
                 <a class="btn ghost" href="https://nada-tiles.vercel.app/" target="_blank" rel="noopener">Tab Baru</a>
-                <a class="btn ghost" href="https://github.com/yblig/experiment/tree/main/nada-tiles" target="_blank" rel="noopener">Kode</a>
                 <button class="btn ghost small" data-qv="nada">Detail</button>
               </div>
             </div>
@@ -612,6 +635,68 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <a href="#kontak" class="btn">Mulai Ngobrol</a>
         </div>
       </div>
+
+      <div class="more-head" data-reveal>
+        <h3>Karya lainnya</h3>
+        <p>Game, aplikasi, dan website lain yang sudah online.</p>
+      </div>
+      <div class="minis">
+        <a class="mini" data-cat="game" href="https://sunset-bay-blond.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.00s">
+          <span class="work-kind">Game Web 3D · Open World</span>
+          <h3>Sunset Bay</h3>
+          <p>Game kota pantai 3D: jalan kaki, nyetir, sampai terbang keliling kota, ambil pekerjaan, dan kabur dari kejaran polisi.</p>
+          <span class="mini-foot"><em>sunset-bay-blond.vercel.app</em><b>Main <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="game" href="https://light-sigma-three.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.06s">
+          <span class="work-kind">Game Papan · 2 Pemain</span>
+          <h3>Catur Kayu Klasik</h3>
+          <p>Catur dua pemain berhadapan di satu layar, lengkap dengan tombol undo, status giliran, dan riwayat langkah.</p>
+          <span class="mini-foot"><em>light-sigma-three.vercel.app</em><b>Main <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="game" href="https://vocabulary-battle-lime.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.12s">
+          <span class="work-kind">Game Edukasi · Bahasa Inggris</span>
+          <h3>Vocabulary Battle</h3>
+          <p>Kuis kosakata buat di kelas: lawan AI atau dua tim dengan waktu, tingkat kesulitan, dan papan skor. Guru bisa bikin soal sendiri dan cetak lembar kerja.</p>
+          <span class="mini-foot"><em>vocabulary-battle-lime.vercel.app</em><b>Main <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="app" href="https://strukku-eight.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.00s">
+          <span class="work-kind">Aplikasi Kasir · UMKM</span>
+          <h3>Strukku</h3>
+          <p>Aplikasi kasir di HP untuk usaha kecil: produk dan stok, pelanggan dan diskon member, keuangan, shift kasir, sampai cetak struk.</p>
+          <span class="mini-foot"><em>strukku-eight.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="app" href="https://ruang-dongeng-zeta.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.06s">
+          <span class="work-kind">Web App · Anak & Keluarga</span>
+          <h3>Ruang Dongeng</h3>
+          <p>Dongeng sebelum tidur dengan narasi, efek suara, dan musik. Pengguna juga bisa menulis dan menyimpan cerita sendiri.</p>
+          <span class="mini-foot"><em>ruang-dongeng-zeta.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="app" href="https://library-five-woad.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.12s">
+          <span class="work-kind">Web Belajar · Kelas 6 SD</span>
+          <h3>Library UTS SDWS</h3>
+          <p>Perpustakaan belajar untuk siswa kelas 6 menjelang UTS: folder materi, bacaan, dan latihan soal yang diacak.</p>
+          <span class="mini-foot"><em>library-five-woad.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="app" href="https://kaca-ramalan.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.00s">
+          <span class="work-kind">Web App · Hiburan</span>
+          <h3>Kaca Ramalan</h3>
+          <p>Ramalan masa depan buat seru-seruan: pilih tahun lalu pakai kamera atau selfie, hasilnya acak dan cuma buat hiburan.</p>
+          <span class="mini-foot"><em>kaca-ramalan.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="web" href="https://warung-bjm.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.06s">
+          <span class="work-kind">Website Kuliner · Bali</span>
+          <h3>Warung BJM</h3>
+          <p>Website warung Sate Karangasem dan kuliner Bali, dengan pesanan nasi kotak dan porsi besar lewat WhatsApp.</p>
+          <span class="mini-foot"><em>warung-bjm.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+        <a class="mini" data-cat="web" href="https://ucapan-nyepi.vercel.app/" target="_blank" rel="noopener" data-reveal style="--d:0.12s">
+          <span class="work-kind">Halaman Ucapan · Hari Raya</span>
+          <h3>Ucapan Nyepi Saka 1948</h3>
+          <p>Halaman ucapan Nyepi berisi penjelasan Catur Brata Penyepian, hitung mundur, dan kirim pesan damai ke keluarga dan teman.</p>
+          <span class="mini-foot"><em>ucapan-nyepi.vercel.app</em><b>Buka <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></b></span>
+        </a>
+      </div>
+
     </div>
   </section>
 
@@ -620,8 +705,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   <section class="section" style="padding-top:0" aria-label="Angka singkat">
     <div class="wrap">
       <div class="stats">
-        <div class="stat" data-reveal style="--d:0s"><b class="grad-text" data-count="4">0</b><span>Proyek sudah live</span></div>
-        <div class="stat" data-reveal style="--d:.08s"><b class="grad-text" data-count="2">0</b><span>Game yang bisa dimainkan</span></div>
+        <div class="stat" data-reveal style="--d:0s"><b class="grad-text" data-count="13">0</b><span>Proyek sudah live</span></div>
+        <div class="stat" data-reveal style="--d:.08s"><b class="grad-text" data-count="5">0</b><span>Game yang bisa dimainkan</span></div>
         <div class="stat" data-reveal style="--d:.16s"><b class="grad-text" data-count="4">0</b><span>Map 3D di Balap Kursi Kantor</span></div>
         <div class="stat" data-reveal style="--d:.24s"><b class="grad-text" data-count="0">0</b><span>Template asal tempel</span></div>
       </div>
@@ -705,7 +790,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <div class="tech" data-reveal style="--d:0.08s"><span class="mono">audio</span><h3>Web Audio</h3><p>Suara dan musik dibuat langsung lewat kode.</p></div>
         <div class="tech" data-reveal style="--d:0.12s"><span class="mono">realtime</span><h3>WebRTC</h3><p>Main bareng teman tanpa server game sendiri.</p></div>
         <div class="tech" data-reveal style="--d:0.16s"><span class="mono">deploy</span><h3>Vercel</h3><p>Website online cepat dengan HTTPS otomatis.</p></div>
-        <div class="tech" data-reveal style="--d:0.20s"><span class="mono">kode</span><h3>GitHub</h3><p>Kode tersimpan rapi dan bisa dicek.</p></div>
+        <div class="tech" data-reveal style="--d:0.20s"><span class="mono">versi</span><h3>GitHub</h3><p>Setiap perubahan tersimpan, gampang dibalikin kalau ada yang salah.</p></div>
         <div class="tech" data-reveal style="--d:0.24s"><span class="mono">mobile</span><h3>Android APK</h3><p>Game web dibungkus jadi aplikasi Android.</p></div>
         <div class="tech" data-reveal style="--d:0.28s"><span class="mono">google</span><h3>SEO dasar</h3><p>Sitemap, data terstruktur, dan Search Console.</p></div>
         <div class="tech" data-reveal style="--d:0.32s"><span class="mono">ux</span><h3>Mobile-first</h3><p>Desain mulai dari layar kecil dulu.</p></div>
@@ -784,10 +869,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <a class="contact" data-reveal style="--d:.08s" href="mailto:gilbydaniswara2@gmail.com" data-copy="gilbydaniswara2@gmail.com">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
           <div><small>Email</small><b>gilbydaniswara2@gmail.com</b></div>
-        </a>
-        <a class="contact" data-reveal style="--d:.16s" href="https://github.com/yblig" target="_blank" rel="noopener">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.5-4-2-6-2.5M15 22v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.5 6-6.6a5 5 0 0 0-1.4-3.6 4.7 4.7 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C6.1 2.1 5 2.4 5 2.4a4.7 4.7 0 0 0-.1 3.5A5 5 0 0 0 3.5 9.5c0 5.1 3 6.3 6 6.6a3 3 0 0 0-.9 2.4V22"/></svg></div>
-          <div><small>GitHub</small><b>github.com/yblig</b></div>
         </a>
       </div>
     </div>
@@ -937,11 +1018,11 @@ const LSs=(k,v)=>{try{localStorage.setItem(k,v);}catch(_){}};
 
 /* project data */
 const P={
-  sdws:{t:'SD Wirya Sedana',k:'Profil Sekolah · Batubulan, Gianyar',live:'https://sd-wirya-sedana.vercel.app/',code:'https://github.com/yblig/sd-wirya-sedana',img:['images/sdws.jpg','images/sdws-m.jpg'],
+  sdws:{t:'SD Wirya Sedana',k:'Profil Sekolah · Batubulan, Gianyar',live:'https://sd-wirya-sedana.vercel.app/',img:['images/sdws.jpg','images/sdws-m.jpg'],
     d:'Website profil sekolah satu halaman yang enak dibuka orang tua murid dari HP.',f:['Profil, visi dan misi sekolah','Program sekolah','Galeri kegiatan','Lokasi dengan peta','Terdaftar di Google dengan ikon dan sitemap','Desain mobile-first']},
-  moonlight:{t:'Moonlight Art Shop',k:'Toko & Katalog · Bali',live:'https://yblig.github.io/moonlight-art-shop/',code:'https://github.com/yblig/moonlight-art-shop',img:['images/moonlight.jpg','images/moonlight-m.jpg'],
+  moonlight:{t:'Moonlight Art Shop',k:'Toko & Katalog · Bali',live:'https://yblig.github.io/moonlight-art-shop/',img:['images/moonlight.jpg','images/moonlight-m.jpg'],
     d:'Website promosi art shop terakota, gerabah, dan dekorasi interior.',f:['Galeri produk','Pesan langsung lewat WhatsApp','Bahasa Indonesia dan English','Lokasi toko dengan peta','Ringan dibuka di HP']},
-  nada:{t:'Nada Tiles',k:'Game Web & Android · Rhythm Game',live:'https://nada-tiles.vercel.app/',code:'https://github.com/yblig/experiment/tree/main/nada-tiles',img:['images/nada-tiles.jpg'],play:true,
+  nada:{t:'Nada Tiles',k:'Game Web & Android · Rhythm Game',live:'https://nada-tiles.vercel.app/',img:['images/nada-tiles.jpg'],play:true,
     d:'Game piano tiles yang bisa dimainkan di browser dan Android.',f:['Upload MP3, not tersusun otomatis','Editor chart','Market lagu publik','Papan skor dunia dan komentar','Level dan pencapaian','Versi APK Android']},
   balap:{t:'Balap Kursi Kantor',k:'Game Web 3D · Racing · Early Access',live:'https://balap-kursi-kantor.vercel.app/',img:['images/balap-kursi-kantor.jpg','images/balap-kursi-kantor-menu.jpg'],play:true,
     d:'Balapan kursi kantor 3D di kantor, gudang, parkiran basement, dan lobi mal. Masih early access, kontennya terus bertambah.',f:['4 map 3D yang luas','Loncatan, jalur cabang, dan panah dorongan','Drift dengan turbo 3 level','Boost dengan cooldown','Time trial melawan bayangan rekor','Multiplayer online sampai 4 orang','Analog layar sentuh dan stik game','Pengaturan grafis buat HP dan tablet']}
@@ -959,7 +1040,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.querySelect
 function quickView(id){const p=P[id];if(!p)return;$('qvTitle').textContent=p.t;
   $('qvBody').innerHTML=`<div class="qv-gallery">${p.img.map(s=>`<img src="${s}" alt="${esc(p.t)}" loading="lazy">`).join('')}</div>
   <span class="work-kind">${esc(p.k)}</span><p style="color:var(--muted)">${esc(p.d)}</p><ul class="qv-list">${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
-  <div class="work-links">${p.play?`<button class="btn" data-play="${id}">Main di Sini</button>`:''}<a class="btn ${p.play?'ghost':''}" href="${p.live}" target="_blank" rel="noopener">Lihat Live</a>${p.code?`<a class="btn ghost" href="${p.code}" target="_blank" rel="noopener">Kode</a>`:''}</div>`;
+  <div class="work-links">${p.play?`<button class="btn" data-play="${id}">Main di Sini</button>`:''}<a class="btn ${p.play?'ghost':''}" href="${p.live}" target="_blank" rel="noopener">Lihat Live</a></div>`;
   openModal($('qv'));}
 /* play inline */
 function play(id){const p=P[id];if(!p)return;const m=$('qv');if(m.classList.contains('on'))closeModal(m);
@@ -972,7 +1053,7 @@ document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q
 /* filter */
 const filters=document.querySelectorAll('.filter');
 filters.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;filters.forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});
-  document.querySelectorAll('.work[data-cat]').forEach(w=>{const show=f==='all'||w.dataset.cat===f;w.classList.toggle('hide',!show);if(show)w.classList.add('in');});}));
+  document.querySelectorAll('.work[data-cat],.mini[data-cat]').forEach(w=>{const show=f==='all'||w.dataset.cat===f;w.classList.toggle('hide',!show);if(show)w.classList.add('in');});}));
 
 /* counters */
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count;if(reduce||to===0){el.textContent=to;return;}
@@ -1015,11 +1096,19 @@ $('themeBtn').addEventListener('click',()=>applyTheme(themeI+1,true));
 const CMDS=[
   ...['karya:Karya','layanan:Layanan','stack:Teknologi','proses:Proses','faq:FAQ','kontak:Kontak'].map(s=>{const [id,n]=s.split(':');return {n:'Ke bagian '+n,k:'bagian',run:()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'})};}),
   ...Object.entries(P).map(([id,p])=>({n:p.t,k:p.play?'main':'karya',run:()=>p.play?play(id):quickView(id)})),
+  {n:'Sunset Bay',k:'game',run:()=>window.open('https://sunset-bay-blond.vercel.app/','_blank','noopener')},
+  {n:'Catur Kayu Klasik',k:'game',run:()=>window.open('https://light-sigma-three.vercel.app/','_blank','noopener')},
+  {n:'Vocabulary Battle',k:'game',run:()=>window.open('https://vocabulary-battle-lime.vercel.app/','_blank','noopener')},
+  {n:'Strukku',k:'aplikasi',run:()=>window.open('https://strukku-eight.vercel.app/','_blank','noopener')},
+  {n:'Ruang Dongeng',k:'aplikasi',run:()=>window.open('https://ruang-dongeng-zeta.vercel.app/','_blank','noopener')},
+  {n:'Library UTS SDWS',k:'aplikasi',run:()=>window.open('https://library-five-woad.vercel.app/','_blank','noopener')},
+  {n:'Kaca Ramalan',k:'aplikasi',run:()=>window.open('https://kaca-ramalan.vercel.app/','_blank','noopener')},
+  {n:'Warung BJM',k:'website',run:()=>window.open('https://warung-bjm.vercel.app/','_blank','noopener')},
+  {n:'Ucapan Nyepi Saka 1948',k:'website',run:()=>window.open('https://ucapan-nyepi.vercel.app/','_blank','noopener')},
   {n:'Chat WhatsApp',k:'kontak',run:()=>window.open('https://wa.me/6282135272525','_blank','noopener')},
   {n:'Salin email',k:'kontak',run:()=>navigator.clipboard&&navigator.clipboard.writeText('gilbydaniswara2@gmail.com').then(()=>toast('Email disalin'))},
   {n:'Ganti warna tema',k:'aksi',run:()=>applyTheme(themeI+1,true)},
-  {n:'Bagikan portofolio',k:'aksi',run:()=>$('shareBtn').click()},
-  {n:'GitHub Gilby',k:'link',run:()=>window.open('https://github.com/yblig','_blank','noopener')}];
+  {n:'Bagikan portofolio',k:'aksi',run:()=>$('shareBtn').click()}];
 const cmdM=$('cmd'),cmdIn=$('cmdIn'),cmdList=$('cmdList');let cmdRes=[],cmdSel=0;
 function cmdRender(){const q=cmdIn.value.trim().toLowerCase();cmdRes=CMDS.filter(c=>!q||(c.n+' '+c.k).toLowerCase().includes(q));cmdSel=Math.min(cmdSel,Math.max(0,cmdRes.length-1));
   cmdList.innerHTML=cmdRes.length?cmdRes.map((c,i)=>`<li role="option" data-i="${i}" class="${i===cmdSel?'sel':''}" aria-selected="${i===cmdSel}"><b>${esc(c.n)}</b><small>${c.k}</small></li>`).join(''):'<div class="empty">Nggak ketemu</div>';}
