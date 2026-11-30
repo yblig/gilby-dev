@@ -3,12 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gilby-dev.vercel.app/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://gilby-dev.vercel.app/images/logo.png</image:loc><image:title>Logo gilby.dev</image:title></image:image>
     <image:image><image:loc>https://gilby-dev.vercel.app/images/sdws.jpg</image:loc><image:title>Website SD Wirya Sedana</image:title></image:image>
     <image:image><image:loc>https://gilby-dev.vercel.app/images/moonlight.jpg</image:loc><image:title>Website Moonlight Art Shop</image:title></image:image>
     <image:image><image:loc>https://gilby-dev.vercel.app/images/nada-tiles.jpg</image:loc><image:title>Game Nada Tiles</image:title></image:image>
+    <image:image><image:loc>https://gilby-dev.vercel.app/images/balap-kursi-kantor.jpg</image:loc><image:title>Game Balap Kursi Kantor</image:title></image:image>
   </url>
 </urlset>

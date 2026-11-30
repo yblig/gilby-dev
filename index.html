@@ -51,6 +51,16 @@
       "image": "https://gilby-dev.vercel.app/images/icon-512.png",
       "url": "https://gilby-dev.vercel.app/",
       "inLanguage": "id"
+    },
+    {
+      "@type": "ItemList",
+      "name": "Karya Gilby",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"SD Wirya Sedana","url":"https://sd-wirya-sedana.vercel.app/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Moonlight Art Shop","url":"https://yblig.github.io/moonlight-art-shop/","creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"Nada Tiles","url":"https://nada-tiles.vercel.app/","genre":"Rhythm","gamePlatform":["Web browser","Android"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}},
+        {"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Balap Kursi Kantor","url":"https://balap-kursi-kantor.vercel.app/","genre":"Racing","gamePlatform":"Web browser","image":"https://gilby-dev.vercel.app/images/balap-kursi-kantor.jpg","playMode":["SinglePlayer","MultiPlayer"],"creator":{"@id":"https://gilby-dev.vercel.app/#gilby"}}}
+      ]
     }
   ]
 }
@@ -61,6 +71,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -303,6 +314,113 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 .js [data-reveal].in.work:hover{transform:translateY(-8px)}
 .work:hover{transform:translateY(-8px)}
 
+
+/* ===== v2 additions ===== */
+.skip{position:fixed;left:12px;top:-60px;z-index:200;padding:12px 18px;border-radius:12px;background:var(--brand);color:var(--on-brand);font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:8px}
+.nav-links a.active{color:var(--text);background:rgba(255,255,255,.06)}
+.nav-tools{display:flex;gap:8px;align-items:center}
+.tool-btn{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);display:grid;place-items:center;cursor:pointer;transition:background .2s,transform .2s}
+.tool-btn:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+.tool-btn svg{width:20px;height:20px}
+.kbd-hint{font-family:var(--mono);font-size:.7rem;color:var(--muted);border:1px solid var(--line);padding:2px 6px;border-radius:6px;margin-left:4px}
+@media (max-width:820px){.nav-tools .hide-sm{display:none}}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-18px 0 30px}
+.filter{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);font:600 .92rem var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .25s}
+.filter b{font-family:var(--mono);font-size:.75rem;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.07);color:var(--text)}
+.filter:hover{color:var(--text)}
+.filter.on{background:var(--gradient);color:var(--on-brand);border-color:transparent}
+.filter.on b{background:rgba(6,18,31,.18);color:var(--on-brand)}
+.work.hide{display:none}
+.work-links .btn.small{min-height:46px;padding:0 18px}
+.badge-new{position:absolute;top:24px;right:24px;z-index:2;font:700 .72rem var(--mono);padding:6px 10px;border-radius:999px;background:#FBBF24;color:#1f1300;box-shadow:0 8px 20px -8px rgba(251,191,36,.8)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat{padding:26px 22px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;background:var(--gradient);opacity:.12}
+.stat b{display:block;font-family:var(--display);font-size:clamp(2.2rem,5vw,3rem);line-height:1}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:.95rem}
+@media (max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.tech{padding:18px;border-radius:18px;background:rgba(255,255,255,.025);border:1px solid var(--line);transition:transform .3s,border-color .3s,background .3s}
+.tech:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.35);background:rgba(34,211,238,.05)}
+.tech .mono{font-size:.72rem;color:var(--brand-text)}
+.tech h3{font-size:1.05rem;margin:6px 0 4px}
+.tech p{color:var(--muted);font-size:.86rem;line-height:1.5}
+@media (max-width:1000px){.stack{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.stack{grid-template-columns:repeat(2,1fr)}}
+/* faq */
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{border-radius:18px;background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:border-color .3s}
+.faq details[open]{border-color:rgba(34,211,238,.35)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:700;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:600 1.4rem var(--mono);color:var(--brand-text);transition:transform .3s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 22px 20px;color:var(--muted)}
+/* form */
+.form{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.form h3{grid-column:1/-1;font-size:1.35rem}
+.form label{display:grid;gap:6px;font-size:.85rem;color:var(--muted);font-weight:600}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{width:100%;font:500 1rem var(--body);color:var(--text);background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:13px 14px;transition:border-color .2s}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--brand)}
+.form .btn{justify-self:start}
+@media (max-width:620px){.form{grid-template-columns:1fr}}
+/* floating */
+.fab{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);transition:transform .25s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:28px;height:28px}
+.totop{position:fixed;right:24px;bottom:88px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--surface-2);color:var(--text);cursor:pointer;display:grid;place-items:center;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 12px 26px -12px rgba(0,0,0,.8)}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;width:46px;height:46px;transform:rotate(-90deg)}
+.totop svg.ring circle{fill:none;stroke-width:3}
+.totop .arrow{width:18px;height:18px}
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;z-index:120;transform:translate(-50%,20px);opacity:0;padding:12px 18px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);font-weight:600;box-shadow:0 20px 40px -18px rgba(0,0,0,.8);transition:opacity .3s,transform .3s;pointer-events:none;max-width:calc(100% - 40px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:18px;background:rgba(2,6,23,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal-box{width:min(860px,100%);max-height:calc(100svh - 36px);overflow:auto;border-radius:24px;background:var(--surface);border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.9);transform:translateY(20px) scale(.98);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.modal.on .modal-box{transform:none}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface);z-index:2}
+.modal-head h3{font-size:1.2rem}
+.x{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);cursor:pointer;display:grid;place-items:center;flex:none}
+.x svg{width:18px;height:18px}
+.qv-body{padding:20px 22px 24px;display:grid;gap:16px}
+.qv-gallery{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.qv-gallery img{width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:1200/630;object-fit:cover}
+.qv-gallery img:only-child{grid-column:1/-1}
+.qv-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;padding:0;margin:0;list-style:none}
+.qv-list li{display:flex;gap:10px;color:var(--muted);font-size:.95rem}
+.qv-list li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--gradient);transform:rotate(45deg)}
+@media (max-width:620px){.qv-list{grid-template-columns:1fr}.qv-gallery{grid-template-columns:1fr}}
+.play-box{width:min(1180px,100%);overflow:hidden}
+.play-frame{position:relative;aspect-ratio:16/9;background:#000}
+.play-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play-note{padding:12px 18px;color:var(--muted);font-size:.88rem}
+/* command palette */
+.cmd .modal-box{width:min(620px,100%);align-self:start;margin-top:10vh}
+.cmd input{width:100%;padding:18px 20px;font:500 1.05rem var(--body);color:var(--text);background:transparent;border:0;border-bottom:1px solid var(--line);outline:none}
+.cmd ul{list-style:none;margin:0;padding:8px;max-height:52vh;overflow:auto}
+.cmd li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;cursor:pointer;color:var(--muted)}
+.cmd li b{color:var(--text);font-weight:600}
+.cmd li small{font-family:var(--mono);font-size:.72rem}
+.cmd li.sel{background:rgba(34,211,238,.1);color:var(--text)}
+.cmd .empty{padding:18px;color:var(--muted);text-align:center}
+.cmd-foot{display:flex;gap:14px;padding:10px 16px;border-top:1px solid var(--line);font:500 .74rem var(--mono);color:var(--muted)}
+/* share row */
+.footer-tools{display:flex;gap:10px;flex-wrap:wrap}
+.footer-tools button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text);font:600 .85rem var(--body);cursor:pointer}
+.footer-tools button:hover{background:rgba(255,255,255,.08)}
+.footer-tools svg{width:16px;height:16px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:130}
+
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js [data-reveal],.js .hero h1 .w{opacity:1!important;transform:none!important}
@@ -319,6 +437,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </defs>
 </svg>
 
+<a class="skip" href="#karya">Lewati ke konten</a>
 <div class="loader" id="loader" aria-hidden="true">
   <div class="loader-inner"><svg class="mark"><use href="#mark"/></svg><span>gilby<b class="grad-text">.dev</b></span></div>
 </div>
@@ -331,10 +450,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <nav class="nav-links" id="navLinks">
       <a href="#karya">Karya</a>
       <a href="#layanan">Layanan</a>
+      <a href="#stack">Teknologi</a>
       <a href="#proses">Proses</a>
+      <a href="#faq">FAQ</a>
       <a href="#kontak" class="btn">Konsultasi</a>
     </nav>
-    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+    <div class="nav-tools">
+      <button class="tool-btn hide-sm" id="cmdBtn" aria-label="Cari cepat (Ctrl K)" title="Cari cepat · Ctrl K"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="tool-btn" id="themeBtn" aria-label="Ganti warna tema" title="Ganti warna tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.8 1.5-1.5 0-1.2-1-1.6-1-2.7 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-7-9-7Z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10.5" cy="7" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/></svg></button>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+    </div>
   </div>
 </header>
 
@@ -383,11 +508,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div class="section-head" data-reveal>
         <span class="eyebrow">// karya terpilih</span>
         <h2>Website yang sudah <span class="grad-text">live</span></h2>
-        <p>Beberapa proyek yang sudah saya kerjakan dan bisa langsung kamu buka.</p>
+        <p>Beberapa proyek yang sudah saya kerjakan dan bisa langsung kamu buka. Gamenya bisa langsung dimainkan dari sini.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Filter karya" data-reveal>
+        <button class="filter on" data-f="all" role="tab" aria-selected="true">Semua <b>4</b></button>
+        <button class="filter" data-f="web" role="tab" aria-selected="false">Website <b>2</b></button>
+        <button class="filter" data-f="game" role="tab" aria-selected="false">Game <b>2</b></button>
       </div>
 
       <div class="works">
-        <article class="work" data-reveal data-tilt style="--d:.05s">
+        <article class="work" data-cat="web" data-id="sdws" data-reveal data-tilt style="--d:.05s">
           <div class="work-in">
             <a class="shot" href="https://sd-wirya-sedana.vercel.app/" target="_blank" rel="noopener">
               <div class="shot-bar"><i></i><i></i><i></i><em>sd-wirya-sedana.vercel.app</em></div>
@@ -402,12 +532,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
                 <a class="btn" href="https://sd-wirya-sedana.vercel.app/" target="_blank" rel="noopener">Lihat Live
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
                 <a class="btn ghost" href="https://github.com/yblig/sd-wirya-sedana" target="_blank" rel="noopener">Kode</a>
+                <button class="btn ghost small" data-qv="sdws">Detail</button>
               </div>
             </div>
           </div>
         </article>
 
-        <article class="work" data-reveal data-tilt style="--d:.18s">
+        <article class="work" data-cat="web" data-id="moonlight" data-reveal data-tilt style="--d:.18s">
           <div class="work-in">
             <a class="shot" href="https://yblig.github.io/moonlight-art-shop/" target="_blank" rel="noopener">
               <div class="shot-bar"><i></i><i></i><i></i><em>yblig.github.io/moonlight-art-shop</em></div>
@@ -422,12 +553,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
                 <a class="btn" href="https://yblig.github.io/moonlight-art-shop/" target="_blank" rel="noopener">Lihat Live
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
                 <a class="btn ghost" href="https://github.com/yblig/moonlight-art-shop" target="_blank" rel="noopener">Kode</a>
+                <button class="btn ghost small" data-qv="moonlight">Detail</button>
               </div>
             </div>
           </div>
         </article>
 
-        <article class="work" data-reveal data-tilt style="--d:.3s">
+        <article class="work" data-cat="game" data-id="nada" data-reveal data-tilt style="--d:.3s">
           <div class="work-in">
             <a class="shot" href="https://nada-tiles.vercel.app/" target="_blank" rel="noopener">
               <div class="shot-bar"><i></i><i></i><i></i><em>nada-tiles.vercel.app</em></div>
@@ -439,9 +571,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
               <p>Game piano tiles yang bisa dimainkan di browser dan Android. Upload MP3 lalu not tersusun otomatis (Auto Tiling), ada editor chart, Market lagu publik dengan papan skor dunia dan komentar, plus level dan pencapaian.</p>
               <div class="tags"><span>Game</span><span>Web Audio</span><span>Android APK</span><span>Backend Vercel</span></div>
               <div class="work-links">
-                <a class="btn" href="https://nada-tiles.vercel.app/" target="_blank" rel="noopener">Main Sekarang
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <button class="btn" data-play="nada">Main di Sini
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></button>
+                <a class="btn ghost" href="https://nada-tiles.vercel.app/" target="_blank" rel="noopener">Tab Baru</a>
                 <a class="btn ghost" href="https://github.com/yblig/experiment/tree/main/nada-tiles" target="_blank" rel="noopener">Kode</a>
+                <button class="btn ghost small" data-qv="nada">Detail</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="work" data-cat="game" data-id="balap" data-reveal data-tilt style="--d:.4s">
+          <span class="badge-new">BARU</span>
+          <div class="work-in">
+            <a class="shot" href="https://balap-kursi-kantor.vercel.app/" target="_blank" rel="noopener">
+              <div class="shot-bar"><i></i><i></i><i></i><em>balap-kursi-kantor.vercel.app</em></div>
+              <img src="images/balap-kursi-kantor.jpg" alt="Tampilan game Balap Kursi Kantor, balapan kursi kantor 3D di gudang" loading="lazy" width="1200" height="630">
+            </a>
+            <div class="work-body">
+              <span class="work-kind">Game Web 3D · Racing · Early Access</span>
+              <h3>Balap Kursi Kantor</h3>
+              <p>Game balapan kursi kantor 3D yang jalan langsung di browser. Empat map luas dengan loncatan, jalur cabang, drift dengan turbo, time trial melawan bayangan rekor sendiri, dan multiplayer online bareng teman sampai 4 orang lewat kode room.</p>
+              <div class="tags"><span>Three.js 3D</span><span>Multiplayer WebRTC</span><span>Analog HP</span><span>Stik Game</span></div>
+              <div class="work-links">
+                <button class="btn" data-play="balap">Main di Sini
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg></button>
+                <a class="btn ghost" href="https://balap-kursi-kantor.vercel.app/" target="_blank" rel="noopener">Tab Baru</a>
+                <button class="btn ghost small" data-qv="balap">Detail</button>
               </div>
             </div>
           </div>
@@ -454,6 +611,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           </div>
           <a href="#kontak" class="btn">Mulai Ngobrol</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- STATS -->
+  <section class="section" style="padding-top:0" aria-label="Angka singkat">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat" data-reveal style="--d:0s"><b class="grad-text" data-count="4">0</b><span>Proyek sudah live</span></div>
+        <div class="stat" data-reveal style="--d:.08s"><b class="grad-text" data-count="2">0</b><span>Game yang bisa dimainkan</span></div>
+        <div class="stat" data-reveal style="--d:.16s"><b class="grad-text" data-count="4">0</b><span>Map 3D di Balap Kursi Kantor</span></div>
+        <div class="stat" data-reveal style="--d:.24s"><b class="grad-text" data-count="0">0</b><span>Template asal tempel</span></div>
       </div>
     </div>
   </section>
@@ -520,6 +690,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     </div>
   </section>
 
+
+  <!-- STACK -->
+  <section class="section" id="stack" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">// teknologi</span>
+        <h2>Alat yang saya <span class="grad-text">pakai</span></h2>
+        <p>Dari website profil sampai game 3D multiplayer, ini yang ada di balik layar.</p>
+      </div>
+      <div class="stack">
+        <div class="tech" data-reveal style="--d:0.00s"><span class="mono">frontend</span><h3>HTML, CSS, JS</h3><p>Ditulis manual tanpa framework berat, jadi ringan dibuka di HP.</p></div>
+        <div class="tech" data-reveal style="--d:0.04s"><span class="mono">3d</span><h3>Three.js</h3><p>Dunia 3D, fisika, dan bayangan buat game di browser.</p></div>
+        <div class="tech" data-reveal style="--d:0.08s"><span class="mono">audio</span><h3>Web Audio</h3><p>Suara dan musik dibuat langsung lewat kode.</p></div>
+        <div class="tech" data-reveal style="--d:0.12s"><span class="mono">realtime</span><h3>WebRTC</h3><p>Main bareng teman tanpa server game sendiri.</p></div>
+        <div class="tech" data-reveal style="--d:0.16s"><span class="mono">deploy</span><h3>Vercel</h3><p>Website online cepat dengan HTTPS otomatis.</p></div>
+        <div class="tech" data-reveal style="--d:0.20s"><span class="mono">kode</span><h3>GitHub</h3><p>Kode tersimpan rapi dan bisa dicek.</p></div>
+        <div class="tech" data-reveal style="--d:0.24s"><span class="mono">mobile</span><h3>Android APK</h3><p>Game web dibungkus jadi aplikasi Android.</p></div>
+        <div class="tech" data-reveal style="--d:0.28s"><span class="mono">google</span><h3>SEO dasar</h3><p>Sitemap, data terstruktur, dan Search Console.</p></div>
+        <div class="tech" data-reveal style="--d:0.32s"><span class="mono">ux</span><h3>Mobile-first</h3><p>Desain mulai dari layar kecil dulu.</p></div>
+        <div class="tech" data-reveal style="--d:0.36s"><span class="mono">kontrol</span><h3>Sentuh dan stik</h3><p>Analog layar sentuh, keyboard, dan gamepad.</p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- PROCESS -->
   <section class="section" id="proses" style="padding-top:0">
     <div class="wrap">
@@ -533,6 +727,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <div class="step" data-reveal style="--d:.1s"><div class="dot">2</div><h3>Desain</h3><p>Saya rancang tampilan sesuai warna dan karakter brand-mu, lalu kita sesuaikan bareng.</p></div>
         <div class="step" data-reveal style="--d:.2s"><div class="dot">3</div><h3>Bangun</h3><p>Website dikerjakan dan bisa kamu cek langsung lewat link preview di HP.</p></div>
         <div class="step" data-reveal style="--d:.3s"><div class="dot">4</div><h3>Online</h3><p>Website tayang di internet, didaftarkan ke Google, dan siap dibagikan ke pelanggan.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">// faq</span>
+        <h2>Yang sering <span class="grad-text">ditanya</span></h2>
+      </div>
+      <div class="faq">
+        <details data-reveal style="--d:0.00s" open><summary>Berapa biaya bikin website?</summary><p>Tergantung kebutuhan dan jumlah halaman. Ceritakan dulu kebutuhanmu lewat konsultasi gratis, nanti saya kasih penawaran yang jelas sebelum mulai.</p></details>
+        <details data-reveal style="--d:0.05s"><summary>Berapa lama pengerjaannya?</summary><p>Landing page biasanya paling cepat, profil lengkap atau game butuh waktu lebih. Jadwal kita sepakati bareng di awal supaya jelas.</p></details>
+        <details data-reveal style="--d:0.10s"><summary>Apakah bisa revisi?</summary><p>Bisa. Selama pengerjaan kamu bisa cek lewat link preview di HP dan minta perubahan sampai pas.</p></details>
+        <details data-reveal style="--d:0.15s"><summary>Domain dan hosting gimana?</summary><p>Website bisa langsung online di alamat vercel.app, atau pakai domain sendiri kalau sudah punya atau mau beli.</p></details>
+        <details data-reveal style="--d:0.20s"><summary>Bisa update isi website sendiri?</summary><p>Data penting seperti nomor WhatsApp, alamat, dan foto dikumpulkan di satu tempat supaya gampang diganti.</p></details>
+        <details data-reveal style="--d:0.25s"><summary>Selain website, bisa bikin game atau aplikasi?</summary><p>Bisa. Contohnya Nada Tiles dan Balap Kursi Kantor di atas, dua-duanya bisa dimainkan di browser.</p></details>
       </div>
     </div>
   </section>
@@ -552,12 +765,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         </div>
       </div>
 
+
+      <form class="form" id="waForm" data-reveal>
+        <h3>Tulis kebutuhanmu, langsung terkirim ke WhatsApp</h3>
+        <label>Nama<input name="nama" autocomplete="name" required maxlength="60" placeholder="Nama kamu"></label>
+        <label>Jenis website<select name="jenis">
+          <option>Landing page</option><option>Company profile</option><option>Profil sekolah</option><option>Toko &amp; katalog</option><option>Portofolio pribadi</option><option>Game atau aplikasi web</option><option>Lainnya</option></select></label>
+        <label class="full">Cerita singkat<textarea name="pesan" maxlength="800" placeholder="Usahanya apa, butuh fitur apa saja"></textarea></label>
+        <button class="btn" type="submit">Kirim lewat WhatsApp
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+
       <div class="contacts">
         <a class="contact" data-reveal style="--d:0s" data-wa href="https://wa.me/6282135272525" target="_blank" rel="noopener">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
           <div><small>WhatsApp</small><b>+62 821-3527-2525</b></div>
         </a>
-        <a class="contact" data-reveal style="--d:.08s" href="mailto:gilbydaniswara2@gmail.com">
+        <a class="contact" data-reveal style="--d:.08s" href="mailto:gilbydaniswara2@gmail.com" data-copy="gilbydaniswara2@gmail.com">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
           <div><small>Email</small><b>gilbydaniswara2@gmail.com</b></div>
         </a>
@@ -573,9 +797,39 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <footer>
   <div class="wrap">
     <a href="#top" class="brand"><svg class="mark"><use href="#mark"/></svg><span>gilby<b>.dev</b></span></a>
+    <div class="footer-tools">
+      <button id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Bagikan</button>
+      <button id="cmdBtn2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Cari cepat<span class="kbd-hint">Ctrl K</span></button>
+    </div>
     <span>© <span id="yr">2026</span> Gilby · Jasa Pembuatan Website</span>
   </div>
 </footer>
+
+<a class="fab" data-wa href="https://wa.me/6282135272525?text=Halo%20Gilby%2C%20saya%20lihat%20portofoliomu" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg></a>
+<button class="totop" id="totop" aria-label="Kembali ke atas"><svg class="ring" viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" stroke="rgba(148,163,184,.2)"/><circle id="ringC" cx="23" cy="23" r="20" stroke="url(#lg)" stroke-dasharray="125.7" stroke-dashoffset="125.7" stroke-linecap="round"/></svg><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<div class="modal" id="qv" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="qvTitle">Detail</h3><button class="x" data-close aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="qv-body" id="qvBody"></div>
+  </div>
+</div>
+<div class="modal" id="play" role="dialog" aria-modal="true" aria-labelledby="playTitle">
+  <div class="modal-box play-box">
+    <div class="modal-head"><h3 id="playTitle">Main</h3><div style="display:flex;gap:8px"><a class="x" id="playOpen" target="_blank" rel="noopener" aria-label="Buka di tab baru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a><button class="x" data-close aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div></div>
+    <div class="play-frame" id="playFrame"></div>
+    <p class="play-note" id="playNote"></p>
+  </div>
+</div>
+<div class="modal cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Cari cepat">
+  <div class="modal-box">
+    <input id="cmdIn" placeholder="Cari karya, bagian, atau perintah" autocomplete="off" spellcheck="false" aria-label="Cari">
+    <ul id="cmdList" role="listbox"></ul>
+    <div class="cmd-foot"><span>↑↓ pilih</span><span>Enter buka</span><span>Esc tutup</span></div>
+  </div>
+</div>
 
 <script>
 document.documentElement.classList.add('js');
@@ -672,6 +926,121 @@ document.querySelectorAll('.btn').forEach(b=>b.addEventListener('pointerdown',e=
   s.className='ripple'; s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;
   b.appendChild(s); setTimeout(()=>s.remove(),600);
 }));
+
+
+/* ===== v2 features ===== */
+const $=id=>document.getElementById(id);
+const toastEl=$('toast');let toastT=null;
+function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove('on'),2200);}
+const LSg=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v;}catch(_){return d;}};
+const LSs=(k,v)=>{try{localStorage.setItem(k,v);}catch(_){}};
+
+/* project data */
+const P={
+  sdws:{t:'SD Wirya Sedana',k:'Profil Sekolah · Batubulan, Gianyar',live:'https://sd-wirya-sedana.vercel.app/',code:'https://github.com/yblig/sd-wirya-sedana',img:['images/sdws.jpg','images/sdws-m.jpg'],
+    d:'Website profil sekolah satu halaman yang enak dibuka orang tua murid dari HP.',f:['Profil, visi dan misi sekolah','Program sekolah','Galeri kegiatan','Lokasi dengan peta','Terdaftar di Google dengan ikon dan sitemap','Desain mobile-first']},
+  moonlight:{t:'Moonlight Art Shop',k:'Toko & Katalog · Bali',live:'https://yblig.github.io/moonlight-art-shop/',code:'https://github.com/yblig/moonlight-art-shop',img:['images/moonlight.jpg','images/moonlight-m.jpg'],
+    d:'Website promosi art shop terakota, gerabah, dan dekorasi interior.',f:['Galeri produk','Pesan langsung lewat WhatsApp','Bahasa Indonesia dan English','Lokasi toko dengan peta','Ringan dibuka di HP']},
+  nada:{t:'Nada Tiles',k:'Game Web & Android · Rhythm Game',live:'https://nada-tiles.vercel.app/',code:'https://github.com/yblig/experiment/tree/main/nada-tiles',img:['images/nada-tiles.jpg'],play:true,
+    d:'Game piano tiles yang bisa dimainkan di browser dan Android.',f:['Upload MP3, not tersusun otomatis','Editor chart','Market lagu publik','Papan skor dunia dan komentar','Level dan pencapaian','Versi APK Android']},
+  balap:{t:'Balap Kursi Kantor',k:'Game Web 3D · Racing · Early Access',live:'https://balap-kursi-kantor.vercel.app/',img:['images/balap-kursi-kantor.jpg','images/balap-kursi-kantor-menu.jpg'],play:true,
+    d:'Balapan kursi kantor 3D di kantor, gudang, parkiran basement, dan lobi mal. Masih early access, kontennya terus bertambah.',f:['4 map 3D yang luas','Loncatan, jalur cabang, dan panah dorongan','Drift dengan turbo 3 level','Boost dengan cooldown','Time trial melawan bayangan rekor','Multiplayer online sampai 4 orang','Analog layar sentuh dan stik game','Pengaturan grafis buat HP dan tablet']}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* modal helpers */
+let lastFocus=null;
+function openModal(m){lastFocus=document.activeElement;m.classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>{const f=m.querySelector('input,button,a');f&&f.focus();},50);}
+function closeModal(m){m.classList.remove('on');if(!document.querySelector('.modal.on'))document.body.style.overflow='';if(m.id==='play')setTimeout(()=>{if(!m.classList.contains('on'))$('playFrame').innerHTML='';},350);lastFocus&&lastFocus.focus&&lastFocus.focus();}
+document.querySelectorAll('.modal').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]'))closeModal(m);});});
+addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.querySelector('.modal.on');if(m)closeModal(m);}});
+
+/* quick view */
+function quickView(id){const p=P[id];if(!p)return;$('qvTitle').textContent=p.t;
+  $('qvBody').innerHTML=`<div class="qv-gallery">${p.img.map(s=>`<img src="${s}" alt="${esc(p.t)}" loading="lazy">`).join('')}</div>
+  <span class="work-kind">${esc(p.k)}</span><p style="color:var(--muted)">${esc(p.d)}</p><ul class="qv-list">${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <div class="work-links">${p.play?`<button class="btn" data-play="${id}">Main di Sini</button>`:''}<a class="btn ${p.play?'ghost':''}" href="${p.live}" target="_blank" rel="noopener">Lihat Live</a>${p.code?`<a class="btn ghost" href="${p.code}" target="_blank" rel="noopener">Kode</a>`:''}</div>`;
+  openModal($('qv'));}
+/* play inline */
+function play(id){const p=P[id];if(!p)return;const m=$('qv');if(m.classList.contains('on'))closeModal(m);
+  $('playTitle').textContent=p.t;$('playOpen').href=p.live;
+  $('playFrame').innerHTML=`<iframe src="${p.live}" title="${esc(p.t)}" allow="fullscreen; autoplay; gamepad; clipboard-write" allowfullscreen loading="lazy"></iframe>`;
+  $('playNote').textContent=id==='balap'?'Keyboard: W kayuh, A D belok, Spasi rem dan drift, Shift boost. Di HP lebih enak buka di tab baru lalu layar penuh.':'Kalau suara belum keluar, ketuk layar game sekali.';
+  openModal($('play'));}
+document.addEventListener('click',e=>{const q=e.target.closest('[data-qv]');if(q){e.preventDefault();quickView(q.dataset.qv);return;}const pl=e.target.closest('[data-play]');if(pl){e.preventDefault();play(pl.dataset.play);}});
+
+/* filter */
+const filters=document.querySelectorAll('.filter');
+filters.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;filters.forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});
+  document.querySelectorAll('.work[data-cat]').forEach(w=>{const show=f==='all'||w.dataset.cat===f;w.classList.toggle('hide',!show);if(show)w.classList.add('in');});}));
+
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count;if(reduce||to===0){el.textContent=to;return;}
+  const t0=performance.now(),dur=1100;(function f(t){const k=Math.min(1,(t-t0)/dur);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f);})(t0);}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+/* scrollspy */
+const spyLinks=[...document.querySelectorAll('#navLinks a[href^="#"]:not(.btn)')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){spyLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-45% 0px -50% 0px'});
+spyLinks.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));s&&sio.observe(s);});
+
+/* back to top + ring */
+const totop=$('totop'),ringC=$('ringC');
+addEventListener('scroll',()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;totop.classList.toggle('on',y>600);ringC.style.strokeDashoffset=125.7*(1-(max>0?y/max:0));},{passive:true});
+totop.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
+
+/* WhatsApp form */
+$('waForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),nama=String(f.get('nama')||'').trim();if(!nama){toast('Isi nama dulu ya');return;}
+  const txt=`Halo Gilby, saya ${nama}.\nMau bikin: ${f.get('jenis')}\n${String(f.get('pesan')||'').trim()}`;
+  window.open('https://wa.me/6282135272525?text='+encodeURIComponent(txt),'_blank','noopener');});
+
+/* copy email (long press safe: only intercept with modifier free click on desktop) */
+document.querySelectorAll('[data-copy]').forEach(a=>a.addEventListener('click',e=>{if(!navigator.clipboard)return;e.preventDefault();navigator.clipboard.writeText(a.dataset.copy).then(()=>toast('Email disalin: '+a.dataset.copy),()=>{});setTimeout(()=>{location.href=a.href;},400);}));
+
+/* share */
+$('shareBtn').addEventListener('click',async()=>{const data={title:document.title,text:'Portofolio Gilby, web developer',url:location.origin+location.pathname};
+  if(navigator.share){try{await navigator.share(data);}catch(_){}return;}try{await navigator.clipboard.writeText(data.url);toast('Link disalin');}catch(_){toast(data.url);}});
+
+/* accent themes */
+const THEMES=[
+  {n:'Cyan',v:{'--brand':'#22D3EE','--brand-2':'#8B5CF6','--brand-text':'#5EEAF8','--brand-200':'#A5F3FC','--gradient':'linear-gradient(135deg,#22D3EE 0%,#6D8CF6 50%,#8B5CF6 100%)'}},
+  {n:'Sunset',v:{'--brand':'#FB923C','--brand-2':'#EC4899','--brand-text':'#FDBA74','--brand-200':'#FED7AA','--gradient':'linear-gradient(135deg,#FBBF24 0%,#FB7185 55%,#EC4899 100%)'}},
+  {n:'Hijau',v:{'--brand':'#34D399','--brand-2':'#22D3EE','--brand-text':'#6EE7B7','--brand-200':'#A7F3D0','--gradient':'linear-gradient(135deg,#A3E635 0%,#34D399 50%,#22D3EE 100%)'}}];
+let themeI=+LSg('gd_theme',0)||0;
+function applyTheme(i,say){themeI=(i+THEMES.length)%THEMES.length;const t=THEMES[themeI];for(const k in t.v)document.documentElement.style.setProperty(k,t.v[k]);LSs('gd_theme',themeI);if(say)toast('Tema: '+t.n);}
+applyTheme(themeI,false);
+$('themeBtn').addEventListener('click',()=>applyTheme(themeI+1,true));
+
+/* command palette */
+const CMDS=[
+  ...['karya:Karya','layanan:Layanan','stack:Teknologi','proses:Proses','faq:FAQ','kontak:Kontak'].map(s=>{const [id,n]=s.split(':');return {n:'Ke bagian '+n,k:'bagian',run:()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'})};}),
+  ...Object.entries(P).map(([id,p])=>({n:p.t,k:p.play?'main':'karya',run:()=>p.play?play(id):quickView(id)})),
+  {n:'Chat WhatsApp',k:'kontak',run:()=>window.open('https://wa.me/6282135272525','_blank','noopener')},
+  {n:'Salin email',k:'kontak',run:()=>navigator.clipboard&&navigator.clipboard.writeText('gilbydaniswara2@gmail.com').then(()=>toast('Email disalin'))},
+  {n:'Ganti warna tema',k:'aksi',run:()=>applyTheme(themeI+1,true)},
+  {n:'Bagikan portofolio',k:'aksi',run:()=>$('shareBtn').click()},
+  {n:'GitHub Gilby',k:'link',run:()=>window.open('https://github.com/yblig','_blank','noopener')}];
+const cmdM=$('cmd'),cmdIn=$('cmdIn'),cmdList=$('cmdList');let cmdRes=[],cmdSel=0;
+function cmdRender(){const q=cmdIn.value.trim().toLowerCase();cmdRes=CMDS.filter(c=>!q||(c.n+' '+c.k).toLowerCase().includes(q));cmdSel=Math.min(cmdSel,Math.max(0,cmdRes.length-1));
+  cmdList.innerHTML=cmdRes.length?cmdRes.map((c,i)=>`<li role="option" data-i="${i}" class="${i===cmdSel?'sel':''}" aria-selected="${i===cmdSel}"><b>${esc(c.n)}</b><small>${c.k}</small></li>`).join(''):'<div class="empty">Nggak ketemu</div>';}
+function cmdOpen(){cmdIn.value='';cmdSel=0;cmdRender();openModal(cmdM);}
+function cmdRun(i){const c=cmdRes[i];if(!c)return;closeModal(cmdM);setTimeout(c.run,60);}
+cmdIn.addEventListener('input',()=>{cmdSel=0;cmdRender();});
+cmdIn.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();cmdSel=Math.min(cmdRes.length-1,cmdSel+1);cmdRender();}else if(e.key==='ArrowUp'){e.preventDefault();cmdSel=Math.max(0,cmdSel-1);cmdRender();}else if(e.key==='Enter'){e.preventDefault();cmdRun(cmdSel);}});
+cmdList.addEventListener('click',e=>{const li=e.target.closest('li');if(li)cmdRun(+li.dataset.i);});
+$('cmdBtn').addEventListener('click',cmdOpen);$('cmdBtn2').addEventListener('click',cmdOpen);
+addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''));if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();cmdM.classList.contains('on')?closeModal(cmdM):cmdOpen();}else if(e.key==='/'&&!typing&&!document.querySelector('.modal.on')){e.preventDefault();cmdOpen();}});
+
+/* confetti easter egg: konami code or tap the logo 5x */
+function confetti(){if(reduce)return;const c=$('confetti'),g=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const cols=['#22D3EE','#8B5CF6','#FBBF24','#34D399','#FB7185'];
+  const ps=Array.from({length:160},()=>({x:innerWidth/2,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*12-4,s:4+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:cols[(Math.random()*5)|0]}));let t=0;
+  (function f(){g.clearRect(0,0,c.width,c.height);t++;for(const p of ps){p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.fillStyle=p.c;g.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);g.restore();}
+    if(t<200)requestAnimationFrame(f);else g.clearRect(0,0,c.width,c.height);})();}
+const KON=['arrowup','arrowup','arrowdown','arrowdown','arrowleft','arrowright','arrowleft','arrowright','b','a'];let konI=0;
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();konI=k===KON[konI]?konI+1:(k===KON[0]?1:0);if(konI===KON.length){konI=0;confetti();toast('Kode rahasia! Sekarang coba main Balap Kursi Kantor');}});
+let logoTaps=0,logoT=null;document.querySelectorAll('.brand').forEach(b=>b.addEventListener('click',()=>{logoTaps++;clearTimeout(logoT);logoT=setTimeout(()=>logoTaps=0,1500);if(logoTaps>=5){logoTaps=0;confetti();toast('Ketemu rahasianya');}}));
+
+/* PWA: register nothing heavy, just manifest; hint once on mobile */
 
 if(fine && !reduce){
   /* cursor glow */
